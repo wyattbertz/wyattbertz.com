@@ -3,19 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wyatt Bertz</title> <!-- EDIT: text shown as the Google headline / browser tab -->
-  <meta name="description" content="Wyatt Bertz is an artist working across sculpture, video, design, sound and performance."> <!-- EDIT: Google description -->
+
+  <!-- EDIT: Google headline + browser tab -->
+  <title>Wyatt Bertz</title>
+  <!-- EDIT: Google description -->
+  <meta name="description" content="Wyatt Bertz is an artist working across sculpture, video, design, sound and performance.">
+
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="canonical" href="https://wyattbertz.com/">
+
+  <!-- Link previews (iMessage, Instagram DMs, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wyattbertz.com/">
   <meta property="og:title" content="Wyatt Bertz">
   <meta property="og:description" content="Wyatt Bertz is an artist working across sculpture, video, design, sound and performance.">
   <meta property="og:image" content="https://wyattbertz.com/favicon.png">
+
   <style>
-    html, body { margin: 0; height: 100%; overflow: hidden; }
-    iframe { border: 0; width: 100%; height: 100%; display: block; }
+    :root {
+      --bg: #0e0e0e;
+      --fg: #ecebe6;
+      --muted: #8a8984;
+      --line: #2a2a28;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: clamp(24px, 5vw, 56px);
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 900px;
+    }
+    h1 {
+      font-size: clamp(48px, 11vw, 140px);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 0.9;
+      margin: 0 0 28px;
+    }
+    .bio {
+      font-size: clamp(17px, 2vw, 21px);
+      line-height: 1.45;
+      color: var(--muted);
+      max-width: 34em;
+      margin: 0 0 44px;
+    }
+    .enter {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 30px;
+      border: 1px solid var(--fg);
+      border-radius: 999px;
+      color: var(--fg);
+      text-decoration: none;
+      font-size: 18px;
+      letter-spacing: 0.02em;
+      transition: background 0.2s, color 0.2s;
+    }
+    .enter:hover, .enter:focus-visible {
+      background: var(--fg);
+      color: var(--bg);
+      outline: none;
+    }
+    .enter span { transition: transform 0.2s; }
+    .enter:hover span { transform: translateX(4px); }
+    .ig {
+      align-self: flex-start;
+      display: inline-flex;
+      margin-top: 56px;
+      margin-left: 4px;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .ig:hover, .ig:focus-visible { color: var(--fg); outline: none; }
   </style>
 </head>
 <body>
-  <iframe src="https://verse.loop.onland.io/yH3NqtU/" title="Wyatt Bertz" allow="autoplay; fullscreen; clipboard-write"></iframe>
+  <main>
+    <h1>Wyatt Bertz</h1>
+
+    <!-- EDIT: your bio line -->
+    <p class="bio">Artist working across sculpture, video, design, sound and performance.</p>
+
+    <a class="enter" href="https://verse.loop.onland.io/yH3NqtU/">Don't Go in the Basement <span aria-hidden="true">→</span></a>
+
+    <a class="ig" href="https://www.instagram.com/wyatt_bertz/" target="_blank" rel="noopener" aria-label="Instagram @wyatt_bertz">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5"/>
+        <circle cx="12" cy="12" r="4.2"/>
+        <circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/>
+      </svg>
+    </a>
+  </main>
 </body>
 </html>
